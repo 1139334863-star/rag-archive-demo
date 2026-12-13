@@ -1,0 +1,27 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# === 虚拟环境（体积大，不提交） ===
+venv/
+.venv/
+
+# === 向量库持久化数据（生成物，可运行 step6 重新生成） ===
+chroma_db/
+
+# === 本地模型缓存 ===
+.cache/
+models/
+
+# === 密钥 / 环境变量 ===
+.env
+*.env
+.env.*
+
+# === IDE / 系统 ===
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
