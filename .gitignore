@@ -19,6 +19,8 @@ models/
 .env
 *.env
 .env.*
+# 本地一键启动脚本（内含明文 API Key，勿提交）
+run_demo.bat
 
 # === IDE / 系统 ===
 .idea/
